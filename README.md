@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/merge-dark.svg">
-    <img src="assets/merge-light.svg" width="560" alt="A retro computer merges two branches, rings, and a MERGE notification pops up beside it">
+    <img src="assets/merge-light.svg" width="560" alt="A computer screen shows a branch joining main; the computer rings and a MERGE notification pops up beside it">
   </picture>
 </p>
 
