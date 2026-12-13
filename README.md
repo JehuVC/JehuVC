@@ -21,13 +21,13 @@ Right now I'm building a management system for a small business. In my own time,
 ### Projects
 
 <details open>
-<summary><b>Sales that work without signal</b> · management system for a small business</summary>
+<summary><b>Sales that work without signal</b> · freelance work for a small business</summary>
 
-Salespeople on the road can register orders offline. The phone keeps them in a queue and syncs them without duplicates when the connection returns. The server recalculates every price, so totals can't be changed from the phone.
+A management system that covers sales, production, payments and reports. I'm its only developer, from the database to the interface. Salespeople on the road can register orders offline; the phone keeps them in a queue and syncs them without duplicates when the connection returns. The server recalculates every price, and 73 automated tests cover pricing, permissions and the offline queue.
 
-`Next.js` `TypeScript` `Supabase` `IndexedDB` `Vitest`
+`Next.js` `TypeScript` `PostgreSQL` `Supabase` `IndexedDB` `Vitest`
 
-<sub>Client project, private code.</sub>
+<sub>Client project, private code. In progress.</sub>
 </details>
 
 <details>
