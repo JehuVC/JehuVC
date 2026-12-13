@@ -12,10 +12,10 @@ Right now I'm building a management system for a small business. In my own time,
 ### What I work with
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/route-dark-mobile.svg">
-  <source media="(max-width: 600px)" srcset="assets/route-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/route-dark.svg">
-  <img src="assets/route-light.svg" width="100%" alt="Interface: React, Next.js, TypeScript, Tailwind CSS. API: NestJS, FastAPI, Node.js, Python. Data: PostgreSQL, Supabase, Prisma, SQLAlchemy. Delivery: Docker, GitHub Actions, Linux, Vercel.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stack-dark-mobile.svg">
+  <source media="(max-width: 600px)" srcset="assets/stack-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <img src="assets/stack-light.svg" width="100%" alt="Interface: React, Next.js, TypeScript, Tailwind CSS. API: NestJS, FastAPI, Node.js, Python. Data: PostgreSQL, Supabase, Prisma, SQLAlchemy. Delivery: Docker, GitHub Actions, Linux, Vercel.">
 </picture>
 
 ### Projects
