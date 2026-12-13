@@ -1,9 +1,9 @@
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-dark-mobile.svg">
-  <source media="(max-width: 600px)" srcset="assets/banner-light-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="Jehudy Valerio Calderón, Full Stack Developer from Alajuela, Costa Rica">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/merge-dark.svg">
+    <img src="assets/merge-light.svg" width="560" alt="A retro computer merges two branches, rings, and a MERGE notification pops up beside it">
+  </picture>
+</p>
 
 I build web applications end to end, from the data model to the deployment. I study Information Systems Engineering at Universidad Nacional (UNA), and I like to see the whole picture before I write the first line.
 
